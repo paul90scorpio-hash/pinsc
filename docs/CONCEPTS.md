@@ -30,7 +30,7 @@ Traffic and potholes are street-style only.
 
 ## Pin lifetime (decay)
 
-**Dilo** and **Couran** pins are **live for 24 hours**, then leave the live map.
+**Dilo** and **Kouran** pins are **live for 24 hours**, then leave the live map.
 
 | Constant | Value | Meaning |
 |---|---|---|

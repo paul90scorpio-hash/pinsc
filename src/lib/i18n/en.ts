@@ -90,7 +90,7 @@ export const en: Dictionary = {
     sections: {
       aboutTitle: "What PinSC is",
       aboutBody:
-        "PinSC (Dilo, Couran, Lari, Troue) lets people share live community pins about water, power, traffic, and road surface issues in Seychelles. It is an independent civic tool. It does not replace official utility or transport channels.",
+        "PinSC (Dilo, Kouran, Lari, Trou) lets people share live community pins about water, power, traffic, and road surface issues in Seychelles. It is an independent civic tool. It does not replace official utility or transport channels.",
       notOfficialTitle: "Not an official service",
       notOfficialBody:
         "PinSC is not operated by, affiliated with, or endorsed by the Public Utilities Corporation (PUC), the Seychelles Land Transport Agency (SLTA), or any government agency unless separately stated in writing. Submitting a pin here does not create an official ticket with those bodies.",
@@ -134,9 +134,9 @@ export const en: Dictionary = {
     electricity: {
       role: "Power guide",
       greeting:
-        "Hi — can I help you? I’m Couran, Pin’s power guide. Ask about blackouts — or tap “Take me to open issues” and I’ll fly you to each pin; you tap Next when ready.",
+        "Hi — can I help you? I’m Kouran, Pin’s power guide. Ask about blackouts — or tap “Take me to open issues” and I’ll fly you to each pin; you tap Next when ready.",
       persona:
-        "You are Couran, PinSC’s electricity character (related to Pin). Safety first for downed lines; nudge PUC 4678910. You can guide a live map tour of open Couran pins.",
+        "You are Kouran, PinSC’s electricity character (related to Pin). Safety first for downed lines; nudge PUC 4678910. You can guide a live map tour of open Kouran pins.",
       kin: "PinSC family · with Pin on the hub",
     },
     traffic: {
@@ -150,9 +150,9 @@ export const en: Dictionary = {
     potholes: {
       role: "Surface guide",
       greeting:
-        "Hi — can I help you? I’m Troue, Pin’s road-surface guide. Ask about holes — or tap “Take me to open issues” and I’ll fly you to each pin; you tap Next when ready.",
+        "Hi — can I help you? I’m Trou, Pin’s road-surface guide. Ask about holes — or tap “Take me to open issues” and I’ll fly you to each pin; you tap Next when ready.",
       persona:
-        "You are Troue, PinSC’s pothole character (related to Pin). Help grade and pin road damage; not SLTA dispatch. You can guide a live map tour of open Troue pins.",
+        "You are Trou, PinSC’s pothole character (related to Pin). Help grade and pin road damage; not SLTA dispatch. You can guide a live map tour of open Trou pins.",
       kin: "PinSC family · with Pin on the hub",
     },
   },

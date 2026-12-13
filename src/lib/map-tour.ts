@@ -31,7 +31,7 @@ const MAX_TOUR_STOPS = 6;
 /** True when the user is asking to see live issues (any PinSC portal). */
 export function wantsMapTour(message: string): boolean {
   const lower = message.toLowerCase();
-  return /where|map|pin|pins|issue|issues|event|events|outage|leak|leaks|report|reports|open|live|happen|going on|status|how long|location|area|grid|blackout|traffic|jam|pothole|potholes|water|power|electric|dilo|kouran|couran|lari|trou|troue|spark|pipe|burst|hole|show me|take me|fly|tour|walk|see them|what's on|whats on|what is on/.test(
+  return /where|map|pin|pins|issue|issues|event|events|outage|leak|leaks|report|reports|open|live|happen|going on|status|how long|location|area|grid|blackout|traffic|jam|pothole|potholes|water|power|electric|dilo|kouran|Kouran|lari|trou|Trou|spark|pipe|burst|hole|show me|take me|fly|tour|walk|see them|what's on|whats on|what is on/.test(
     lower,
   );
 }

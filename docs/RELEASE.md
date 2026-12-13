@@ -17,7 +17,7 @@ Use this before a public or partner-facing release. Tick in order; skip only wit
 - [ ] Legal gate appears once; `/legal` readable in EN and Kreol  
 - [ ] Create street pin (each service); residence + contact on water/power only  
 - [ ] Contacts never appear on public pin / list API  
-- [ ] Dilo/Couran: 24 h decay messaging; repost near expired pin works  
+- [ ] Dilo/Kouran: 24 h decay messaging; repost near expired pin works  
 - [ ] Electricity: 3+ nearby pins show grid-down claim  
 - [ ] Ask PinSC: tips mode without key; AI mode with key  
 - [ ] **Take me to open issues** works on **all four** maps  

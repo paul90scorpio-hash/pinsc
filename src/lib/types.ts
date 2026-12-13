@@ -27,7 +27,7 @@ export type Report = {
 
 export type PublicReport = Omit<Report, "contact"> & {
   hasContact: boolean;
-  /** ISO expiry for Dilo/Couran; null when the service does not decay. */
+  /** ISO expiry for Dilo/Kouran; null when the service does not decay. */
   expiresAt?: string | null;
   /** Hours left on the live map (utility pins only). */
   hoursRemaining?: number | null;

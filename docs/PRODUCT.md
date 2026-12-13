@@ -8,9 +8,9 @@ How the shipped product behaves for users and support.
 |---|---|
 | `/` | Hub — four services, intro, Ask PinSC entry, language switch |
 | `/s/water` | **Dilo** live map |
-| `/s/electricity` | **Couran** live map |
+| `/s/electricity` | **Kouran** live map |
 | `/s/traffic` | **Lari** live map |
-| `/s/potholes` | **Troue** live map |
+| `/s/potholes` | **Trou** live map |
 | `/legal` | Full legal & privacy (EN / Kreol) |
 
 First visit: **LegalGate** must be accepted before using the app. Choice is remembered in the browser.
@@ -27,9 +27,9 @@ First visit: **LegalGate** must be accepted before using the app. Choice is reme
 | Service | Brand | Pin placement | Residence + contact | Hotline nudge | Pin lifetime |
 |---|---|---|---|---|---|
 | Water | Dilo | Map tap | Yes (name + phone required for residence) | PUC **4678910** | **24 h** then decay; repost nearby |
-| Electricity | Couran | Map tap | Yes (name + phone required for residence) | PUC **4678910** | **24 h** then decay; repost nearby |
+| Electricity | Kouran | Map tap | Yes (name + phone required for residence) | PUC **4678910** | **24 h** then decay; repost nearby |
 | Traffic | Lari | **GPS** preferred; map tap fallback | No | — | No auto-decay |
-| Potholes | Troue | Map tap | No (street / anonymous) | — | No auto-decay |
+| Potholes | Trou | Map tap | No (street / anonymous) | — | No auto-decay |
 
 ## Report flow
 
@@ -41,7 +41,7 @@ First visit: **LegalGate** must be accepted before using the app. Choice is reme
 6. Optional **Suggest grade & note** (Ask PinSC assist — AI or tips)
 7. Submit → pin appears on the live satellite map
 
-**Repost (Dilo / Couran):** After decay, if the issue remains, report again near the old pin (~120 m) and choose **Repost same issue** when offered.
+**Repost (Dilo / Kouran):** After decay, if the issue remains, report again near the old pin (~120 m) and choose **Repost same issue** when offered.
 
 Public pins never show residence contact details. The API exposes `hasContact: true/false` only.
 
@@ -69,7 +69,7 @@ On each service map Help sheet:
 - Or chat phrases like “take me / show me / open issues / where are the pins”
 - App flies to each open pin one at a time with a floating card (place, grade, when pinned, how long open)
 
-Characters: Pin family guides (**Dilo**, **Couran**, **Lari**, **Troue**) — greetings mention the tour CTA.
+Characters: Pin family guides (**Dilo**, **Kouran**, **Lari**, **Trou**) — greetings mention the tour CTA.
 
 ### What Ask PinSC can use
 

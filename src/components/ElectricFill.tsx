@@ -1,4 +1,4 @@
-/** Realistic electric energy inside the Couran white card. */
+/** Realistic electric energy inside the Kouran white card. */
 export function ElectricFill() {
   return (
     <span className="electric-fill" aria-hidden>

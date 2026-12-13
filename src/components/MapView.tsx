@@ -230,7 +230,7 @@ export function MapView({
             <div className="popup-card popup-card--grid">
               <strong>Grid claimed · likely down</strong>
               <p>
-                {grid.count} reports in this area — Couran treats that as a
+                {grid.count} reports in this area — Kouran treats that as a
                 feeder / grid outage, not isolated faults.
               </p>
               <p>Highest grade in zone: {grid.maxGrade}</p>

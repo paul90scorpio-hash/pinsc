@@ -16,9 +16,9 @@ On Mahé and the other islands, water leaks, blackouts, jammed roads, and pothol
 **One shell, four live maps**, each with its own character and severity grades:
 
 1. **Dilo** — water leaks and outages  
-2. **Couran** — power disruptions (with neighbourhood “grid down” claims)  
+2. **Kouran** — power disruptions (with neighbourhood “grid down” claims)  
 3. **Lari** — traffic and blockages  
-4. **Troue** — road surface damage  
+4. **Trou** — road surface damage  
 
 The hub (**PinSC**) is the family brand. **Ask PinSC** is the map-aware guide that can answer in English or **Kreol Seselwa** and fly the map to open issues one pin at a time.
 

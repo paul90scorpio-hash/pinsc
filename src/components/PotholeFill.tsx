@@ -1,4 +1,4 @@
-/** Road crater inside the Troue card — quiet enough to keep text readable. */
+/** Road crater inside the Trou card — quiet enough to keep text readable. */
 export function PotholeFill() {
   return (
     <span className="pothole-fill" aria-hidden>

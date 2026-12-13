@@ -140,7 +140,7 @@ export async function POST(request: Request) {
       const reports = await listReports(service);
       // Public OSM places + Open-Meteo weather (no paid Google Maps).
       mapBriefing = await buildEnrichedMapBriefing(reports, service);
-      // Same fly-to tour on Dilo, Couran, Lari, and Troue (and hub when scoped).
+      // Same fly-to tour on Dilo, Kouran, Lari, and Trou (and hub when scoped).
       if (forceTour === true || wantsMapTour(text)) {
         tour = await buildMapTourEnriched(reports, service);
       }

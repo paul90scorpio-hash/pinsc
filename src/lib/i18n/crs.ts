@@ -91,7 +91,7 @@ export const crs: Dictionary = {
     sections: {
       aboutTitle: "Kisa PinSC i ete",
       aboutBody:
-        "PinSC (Dilo, Couran, Lari, Troue) permet dimoun pataz pin vivan lo dilo, kouran, trafik, ek sifas semen dan Sesel. I en zouti kominote endepandan. I pa ranplas kanal ofisyel utilite ouswa transport.",
+        "PinSC (Dilo, Kouran, Lari, Trou) permet dimoun pataz pin vivan lo dilo, kouran, trafik, ek sifas semen dan Sesel. I en zouti kominote endepandan. I pa ranplas kanal ofisyel utilite ouswa transport.",
       notOfficialTitle: "Pa en servis ofisyel",
       notOfficialBody:
         "PinSC pa opere par, afilye avek, ouswa aprouve par Public Utilities Corporation (PUC), Seychelles Land Transport Agency (SLTA), ouswa okenn lazans gouverman si pa deklare a lekrir. En pin isi pa kre en tiket ofisyel avek zot.",
@@ -135,9 +135,9 @@ export const crs: Dictionary = {
     electricity: {
       role: "Gid kouran",
       greeting:
-        "Allo — eski mon kapab ed ou? Mwan Couran, gid kouran Pin. Demann lo nwar — ouswa tap “Menm mwa lo problem ouver” pou vol lo kart; ou tap Next pou pase.",
+        "Allo — eski mon kapab ed ou? Mwan Kouran, gid kouran Pin. Demann lo nwar — ouswa tap “Menm mwa lo problem ouver” pou vol lo kart; ou tap Next pou pase.",
       persona:
-        "Ou se Couran, karakter kouran PinSC (avek Pin). Sekirite premye pour fil tonbe; rapel PUC 4678910. Ou kapab gid en tour lo pin Couran. Reponn an Kreol Seselwa.",
+        "Ou se Kouran, karakter kouran PinSC (avek Pin). Sekirite premye pour fil tonbe; rapel PUC 4678910. Ou kapab gid en tour lo pin Kouran. Reponn an Kreol Seselwa.",
       kin: "Fanmiy PinSC · avek Pin lo hub",
     },
     traffic: {
@@ -151,16 +151,16 @@ export const crs: Dictionary = {
     potholes: {
       role: "Gid sifas semen",
       greeting:
-        "Allo — eski mon kapab ed ou? Mwan Troue, gid sifas semen Pin. Demann lo trou — ouswa tap “Menm mwa lo problem ouver” pou vol lo kart; ou tap Next pou pase.",
+        "Allo — eski mon kapab ed ou? Mwan Trou, gid sifas semen Pin. Demann lo trou — ouswa tap “Menm mwa lo problem ouver” pou vol lo kart; ou tap Next pou pase.",
       persona:
-        "Ou se Troue, karakter sifas semen PinSC (avek Pin). Ed grad ek pin domaz semen; pa SLTA. Ou kapab gid en tour lo pin Troue. Reponn an Kreol Seselwa.",
+        "Ou se Trou, karakter sifas semen PinSC (avek Pin). Ed grad ek pin domaz semen; pa SLTA. Ou kapab gid en tour lo pin Trou. Reponn an Kreol Seselwa.",
       kin: "Fanmiy PinSC · avek Pin lo hub",
     },
   },
   services: {
     water: { label: "Dilo", tagline: "Koule ek panndilo" },
-    electricity: { label: "Couran", tagline: "Problem kouran" },
+    electricity: { label: "Kouran", tagline: "Problem kouran" },
     traffic: { label: "Trafik", tagline: "Semen ek konzestyon" },
-    potholes: { label: "Troue", tagline: "Domaz lo semen" },
+    potholes: { label: "Trou", tagline: "Domaz lo semen" },
   },
 };

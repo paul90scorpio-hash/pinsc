@@ -37,7 +37,7 @@ export function localeHtmlLang(locale: Locale): string {
 
 export function localeReplyInstruction(locale: Locale): string {
   if (locale === "crs") {
-    return "Reply in Seychelles Creole (Kreol Seselwa). Keep it clear and short. Brand names Pin, Dilo, Couran, Lari, Troue, PinSC, PUC stay as written.";
+    return "Reply in Seychelles Creole (Kreol Seselwa). Keep it clear and short. Brand names Pin, Dilo, Kouran, Lari, Trou, PinSC, PUC stay as written.";
   }
   return "Reply in clear English.";
 }

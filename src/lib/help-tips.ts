@@ -20,8 +20,8 @@ const SAFETY: Record<ServiceId, string[]> = {
     "Sparks, downed lines, or burning smell: keep people away and call PUC 4678910 immediately.",
     "PinSC is not the official outage desk — always report dangerous faults to PUC 4678910.",
     "Do not touch fallen cables or metal near them. Call PUC 4678910.",
-    "If 3 or more pins land in one area, Couran claims that zone as a grid likely down — still call PUC 4678910.",
-    "Couran pins stay 24 hours then decay. If power is still out, pin again and choose Repost same issue.",
+    "If 3 or more pins land in one area, Kouran claims that zone as a grid likely down — still call PUC 4678910.",
+    "Kouran pins stay 24 hours then decay. If power is still out, pin again and choose Repost same issue.",
   ],
   traffic: [
     "Accidents or medical emergencies: call the police first. Lari only shows community pins.",
@@ -30,7 +30,7 @@ const SAFETY: Record<ServiceId, string[]> = {
   ],
   potholes: [
     "Deep holes that can damage vehicles: pin them and warn drivers near you if safe.",
-    "Troue is a community map — SLTA does not receive these pins automatically.",
+    "Trou is a community map — SLTA does not receive these pins automatically.",
     "After heavy rain, note the stretch so others can slow down.",
   ],
 };
@@ -41,11 +41,11 @@ const CHAT_OPENERS: Record<ServiceId | "general", string> = {
   water:
     "For water leaks or no supply: pin the spot on Dilo, then call PUC 4678910 so crews get the official report. I can help you choose a grade and a short note.",
   electricity:
-    "For blackouts or dangerous lines: stay clear of anything sparking, call PUC 4678910, then pin Couran if useful for neighbours. Three or more pins in one area claim a grid-down zone on the map. I can help word the report.",
+    "For blackouts or dangerous lines: stay clear of anything sparking, call PUC 4678910, then pin Kouran if useful for neighbours. Three or more pins in one area claim a grid-down zone on the map. I can help word the report.",
   traffic:
     "For jams and blockages: use Report here so Lari pins your GPS. Accidents need the police. I can help pick a severity grade.",
   potholes:
-    "For road damage: pin Troue at the hole with a short note (e.g. middle of lane after rain). I can suggest a grade from your description.",
+    "For road damage: pin Trou at the hole with a short note (e.g. middle of lane after rain). I can suggest a grade from your description.",
 };
 
 function pickTip(service: ServiceId, seed = 0): string {
@@ -90,11 +90,11 @@ export function chatFallbackReply(
 
 function guessService(lower: string): ServiceId | undefined {
   if (/water|leak|dilo|pipe|burst|no water/.test(lower)) return "water";
-  if (/power|electric|outage|blackout|kouran|couran|spark|wire/.test(lower))
+  if (/power|electric|outage|blackout|kouran|Kouran|spark|wire/.test(lower))
     return "electricity";
   if (/traffic|jam|congest|block|lari|accident|road closed/.test(lower))
     return "traffic";
-  if (/pothole|trou|troue|hole|asphalt|surface/.test(lower)) return "potholes";
+  if (/pothole|trou|Trou|hole|asphalt|surface/.test(lower)) return "potholes";
   return undefined;
 }
 
@@ -165,7 +165,7 @@ export function systemPrompt(
     "Keep answers under 160 words, plain language, practical next steps (pin the map, call hotline, stay safe).",
     "When the user asks about issues, outages, where something is, or the live map: use the LIVE MAP STATUS block below.",
     "Keep the chat reply short (2–4 sentences). Say you will show each pin on the map with a floating card, and the user taps Next to move on (no auto-advance). Do not list every pin in long bullet form; the tour shows details.",
-    "Dilo (water) and Couran (electricity) pins stay on the live map for 24 hours then decay. If the fault is still there, the user should report again and choose Repost same issue to renew the pin.",
+    "Dilo (water) and Kouran (electricity) pins stay on the live map for 24 hours then decay. If the fault is still there, the user should report again and choose Repost same issue to renew the pin.",
     "OPEN WEATHER and place names in the briefing come from public sources (Open-Meteo, OpenStreetMap). You may mention rain as soft context for leaks/potholes — never invent official weather warnings.",
     "Never invent pins or locations that are not in LIVE MAP STATUS. If the map is empty, say so clearly.",
     "Do not reveal residence contact details — they are not in the briefing.",

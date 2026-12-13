@@ -17,7 +17,7 @@ Suggested copyright line:
 
 ```
 © 2026 Paul Herve Jean-Marc Frichot trading as devBOXsey. All rights reserved.
-PinSC, Dilo, Couran, Lari and Troue are trademarks of Paul Herve Jean-Marc Frichot.
+PinSC, Dilo, Kouran, Lari and Trou are trademarks of Paul Herve Jean-Marc Frichot.
 ```
 
 ## 2. User-facing terms (shipped in the app)
@@ -56,7 +56,7 @@ Primary index: [`../../ip/README.md`](../../ip/README.md).
 
 **Important:** Seychelles is **not** in the Madrid System — file **national** trademarks. Lead with trademarks + copyright deposit + trade secrets (see strategy doc).
 
-Canonical brands: **Dilo**, **Couran**, **Lari**, **Troue** (same in UI and filings) — see [README.md](./README.md).
+Canonical brands: **Dilo**, **Kouran**, **Lari**, **Trou** (same in UI and filings) — see [README.md](./README.md).
 
 ## 4. Privacy & data handling (ops summary)
 

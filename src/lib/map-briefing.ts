@@ -151,7 +151,7 @@ export function buildMapBriefing(
     ).map((r) => ("hasContact" in r ? r : toPublicReport(r as Report)));
     const grids = detectGridOutages(power);
     if (grids.length > 0) {
-      lines.push("GRID CLAIMS (Couran · 3+ pins in one area):");
+      lines.push("GRID CLAIMS (Kouran · 3+ pins in one area):");
       for (const g of grids) {
         lines.push(
           ` · Zone near ${placeLabel(g.center.lat, g.center.lng)} — ${g.count} pins, claimed radius ~${Math.round(g.radiusM)} m, highest grade ${g.maxGrade}`,
@@ -244,7 +244,7 @@ export function mapAwareFallbackReply(
     "I'll fly you there with a floating card for each — place, grade, when it was pinned, and how long it's been open. Tap Next to move on.",
     service === "electricity" || /grid|power|electric/.test(lower)
       ? briefing.includes("GRID CLAIMS")
-        ? "Couran has also claimed at least one grid-down zone (3+ pins in one area)."
+        ? "Kouran has also claimed at least one grid-down zone (3+ pins in one area)."
         : ""
       : "",
     "Times are Seychelles local. For crews call PUC 4678910 (water/power).",

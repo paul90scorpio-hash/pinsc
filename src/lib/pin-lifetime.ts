@@ -2,7 +2,7 @@ import { haversineM } from "./grid-outages";
 import type { ServiceId } from "./services";
 import type { PublicReport, Report } from "./types";
 
-/** Dilo + Couran pins drop off the live map after this. */
+/** Dilo + Kouran pins drop off the live map after this. */
 export const UTILITY_PIN_TTL_MS = 24 * 60 * 60 * 1000;
 
 /** How far away a new pin can be to offer “repost same issue”. */

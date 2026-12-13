@@ -35,8 +35,8 @@ const BASE = {
   },
   electricity: {
     id: "electricity" as const,
-    name: "Couran",
-    mark: "C",
+    name: "Kouran",
+    mark: "K",
     accent: "#c9a227",
     accentSoft: "#e8d48b",
   },
@@ -49,7 +49,7 @@ const BASE = {
   },
   potholes: {
     id: "potholes" as const,
-    name: "Troue",
+    name: "Trou",
     mark: "T",
     accent: "#5c4d3c",
     accentSoft: "#b5a48c",

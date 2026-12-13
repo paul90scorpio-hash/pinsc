@@ -42,8 +42,8 @@ Regenerate from the repo root: `node scripts/export-docs-pdf.mjs`
 | Service | Brand (UI + IP filings) |
 |---|---|
 | Water | **Dilo** |
-| Electricity | **Couran** |
+| Electricity | **Kouran** |
 | Traffic | **Lari** |
-| Potholes | **Troue** |
+| Potholes | **Trou** |
 
 These spellings are used in the product UI, Ask PinSC characters, legal copy, and the Seychelles trademark pack.

@@ -45,7 +45,7 @@ export const SERVICES: Record<ServiceId, ServiceConfig> = {
   electricity: {
     id: "electricity",
     label: "Electricity",
-    brand: "Couran",
+    brand: "Kouran",
     tagline: "Power disruptions",
     description:
       "Report blackouts, sparks, and broken streetlights. Pins stay 24 hours then decay (repost if still there). Three or more pins in one area claim a grid-down zone.",
@@ -86,7 +86,7 @@ export const SERVICES: Record<ServiceId, ServiceConfig> = {
   potholes: {
     id: "potholes",
     label: "Potholes",
-    brand: "Troue",
+    brand: "Trou",
     tagline: "Road surface damage",
     description: "Report potholes and broken road surfaces.",
     accent: "#5c4d3c",

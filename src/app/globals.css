@@ -1848,7 +1848,7 @@ input[type="file"] {
   animation-duration: 1.8s;
 }
 
-/* Couran — realistic electricity inside the WHITE card */
+/* Kouran — realistic electricity inside the WHITE card */
 .hub-float__3d--electric {
   overflow: hidden;
   isolation: isolate;
@@ -2234,7 +2234,7 @@ input[type="file"] {
     0 0 0 1px color-mix(in srgb, var(--card-accent) 45%, transparent);
 }
 
-/* Troue — asphalt crater inside the card (text stays clear on top) */
+/* Trou — asphalt crater inside the card (text stays clear on top) */
 .hub-float__3d--pothole {
   overflow: hidden;
   isolation: isolate;
@@ -2464,7 +2464,7 @@ input[type="file"] {
     0 0 0 1px color-mix(in srgb, var(--card-accent) 45%, transparent);
 }
 
-/* Couran — orbiting charge */
+/* Kouran — orbiting charge */
 .svc-aura--electricity .aura-glow {
   position: absolute;
   inset: 12px;

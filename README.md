@@ -5,9 +5,9 @@ Live civic reporting for Seychelles — one shell, four maps:
 | Service | Brand | Path |
 |---|---|---|
 | Water leaks & outages | **Dilo** | `/s/water` |
-| Electricity disruptions | **Couran** | `/s/electricity` |
+| Electricity disruptions | **Kouran** | `/s/electricity` |
 | Street traffic | **Lari** | `/s/traffic` |
-| Potholes | **Troue** | `/s/potholes` |
+| Potholes | **Trou** | `/s/potholes` |
 
 Hub: `/` · Legal: `/legal`
 
@@ -80,8 +80,8 @@ Check: `GET /api/help` → `{ ready, provider, mode: "ai"|"tips" }`.
    **Traffic:** GPS pin (map tap if GPS fails)  
    **Potholes:** street pins, anonymous
 4. Optional **Suggest grade & note** → pin on the live satellite map
-5. **Dilo / Couran:** pins stay **24 hours** then decay; **Repost same issue** nearby (~120 m) if still open
-6. **Couran:** 3+ pins in ~600 m claim a **grid-down** zone
+5. **Dilo / Kouran:** pins stay **24 hours** then decay; **Repost same issue** nearby (~120 m) if still open
+6. **Kouran:** 3+ pins in ~600 m claim a **grid-down** zone
 
 Residence contacts stay private (not on the public pin). Water & power still nudge **PUC 4678910**.
 
