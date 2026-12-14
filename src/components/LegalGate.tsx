@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 
@@ -9,14 +8,9 @@ const STORAGE_KEY = "pinsc-legal-v2";
 
 export function LegalGate() {
   const { t } = useLanguage();
-  const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    if (pathname === "/present") {
-      setOpen(false);
-      return;
-    }
     try {
       if (window.localStorage.getItem(STORAGE_KEY) !== "1") {
         setOpen(true);
@@ -24,7 +18,7 @@ export function LegalGate() {
     } catch {
       setOpen(true);
     }
-  }, [pathname]);
+  }, []);
 
   function accept() {
     try {
