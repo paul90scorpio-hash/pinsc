@@ -43,4 +43,8 @@ next-env.d.ts
 # local report store (created on first run)
 /data
 
+# local-only artefacts (adverts, drafts) — never publish
+/local/
+
 .vercel
+
